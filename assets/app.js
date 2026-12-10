@@ -51,7 +51,7 @@ function separarFicha(texto) {
   const meta = {};
   m[1].split('\n').forEach(l => {
     const p = l.indexOf(':');
-    if (p > 0) meta[l.slice(0, p).trim()] = l.slice(p + 1).trim();
+    if (p > 0) meta[l.slice(0, p).trim()] = l.slice(p + 1).trim().replace(/^"(.*)"$/, '$1');
   });
   return { meta, corpo: texto.slice(m[0].length) };
 }

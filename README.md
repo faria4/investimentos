@@ -1,6 +1,6 @@
-# Pilares: Investimentos e Liderança
+# Pilares: Investimentos
 
-Guia pessoal com duas abas: **Investimentos** (imóveis, energia, negócios, franquias, empresas, royalties, créditos, ativos reais e digitais) e **Liderança**.
+Guia pessoal de investimentos fora da bolsa (imóveis, energia, negócios, franquias, empresas, royalties, créditos, ativos reais, digitais, exterior e capital humano), com calculadoras.
 
 ## Estrutura
 

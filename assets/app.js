@@ -1,4 +1,4 @@
-// Pilares: guia de investimentos e liderança
+// Pilares: guia de investimentos
 // Conteúdo em content/<aba>/<secao>/<item>.md ; catálogo em content/investimentos/catalogo.json
 
 const conteudo = document.getElementById('conteudo');
@@ -162,18 +162,13 @@ function paginaInicio() {
   conteudo.innerHTML = `
     <section class="hero">
       <h1>Pilares</h1>
-      <p>Um guia pessoal sobre os dois fundamentos que sustentam uma vida bem construída: saber fazer o dinheiro trabalhar e saber liderar pessoas.</p>
+      <p>Um guia pessoal para saber fazer o dinheiro trabalhar: dos investimentos clássicos aos pouco conhecidos, com números, armadilhas e impostos.</p>
     </section>
     <div class="pilares">
       <a class="pilar" href="#/investimentos">
         <div class="icone">📈</div><h3>Investimentos</h3>
         <p>Imóveis, energia, negócios, franquias, empresas, royalties e muito mais. Cada um com ficha técnica, números e armadilhas.</p>
         <span class="tag">${prontos.size} de ${listaPlana().length} prontos</span>
-      </a>
-      <a class="pilar" href="#/lideranca">
-        <div class="icone">🧭</div><h3>Liderança</h3>
-        <p>Como conduzir pessoas, montar times e tomar decisões.</p>
-        <span class="tag">Em breve</span>
       </a>
       <a class="pilar" href="#/ferramentas">
         <div class="icone">🧮</div><h3>Ferramentas</h3>
@@ -246,12 +241,6 @@ async function paginaItem(id) {
   window.scrollTo(0, 0);
 }
 
-function paginaLideranca() {
-  layout.classList.add('sem-lateral');
-  conteudo.innerHTML = `<h1>Liderança</h1>
-    <div class="embreve">Esta aba será construída depois da aba de Investimentos.</div>`;
-}
-
 function pagina404() {
   layout.classList.add('sem-lateral');
   conteudo.innerHTML = `<h1>Página não encontrada</h1><p><a href="#/">Voltar ao início</a></p>`;
@@ -267,7 +256,6 @@ async function rotear() {
   if (!aba) return paginaInicio();
   if (aba === 'investimentos') return partes[1] ? paginaItem(partes[1]) : paginaInvestimentos();
   if (aba === 'ferramentas') { layout.classList.add('sem-lateral'); return Calc.pagina(conteudo, partes[1]); }
-  if (aba === 'lideranca') return paginaLideranca();
   pagina404();
 }
 

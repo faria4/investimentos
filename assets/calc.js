@@ -77,7 +77,7 @@ const Calc = (() => {
         ['capital', 'Capital investido (R$)', '300000'],
         ['renda', 'Renda líquida mensal do investimento (R$)', '1500'],
         ['valoriz', 'Valorização anual do ativo (%)', '5'],
-        ['cdi', 'CDI ao ano (%)', '14'],
+        ['cdi', 'CDI ao ano (%)', '13.65'],
         ['ir', 'IR sobre a renda fixa (%)', '15'],
         ['anos', 'Horizonte (anos)', '10']
       ],

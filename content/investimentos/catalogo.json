@@ -1,0 +1,390 @@
+{
+  "secoes": [
+    {
+      "id": "base",
+      "titulo": "Base",
+      "icone": "🧱",
+      "descricao": "O ponto de partida: proteção e a régua que mede qualquer outro investimento.",
+      "itens": [
+        {
+          "id": "reserva-de-emergencia",
+          "titulo": "Reserva de emergência"
+        },
+        {
+          "id": "renda-fixa-como-regua",
+          "titulo": "Renda fixa como régua (Tesouro, CDB, LCI/LCA)"
+        },
+        {
+          "id": "previdencia-privada",
+          "titulo": "Previdência privada (PGBL e VGBL)"
+        }
+      ]
+    },
+    {
+      "id": "imoveis",
+      "titulo": "Imóveis",
+      "icone": "🏠",
+      "descricao": "Renda de aluguel, valorização e operações de compra e venda.",
+      "itens": [
+        {
+          "id": "aluguel-residencial",
+          "titulo": "Aluguel residencial tradicional"
+        },
+        {
+          "id": "aluguel-por-temporada",
+          "titulo": "Aluguel por temporada (Airbnb)"
+        },
+        {
+          "id": "kitnets-estudantes",
+          "titulo": "Kitnets e studios para estudantes"
+        },
+        {
+          "id": "imovel-comercial",
+          "titulo": "Imóvel comercial e salas"
+        },
+        {
+          "id": "galpao-logistico",
+          "titulo": "Galpão logístico"
+        },
+        {
+          "id": "imovel-na-planta",
+          "titulo": "Imóvel na planta"
+        },
+        {
+          "id": "leilao-de-imoveis",
+          "titulo": "Leilão de imóveis"
+        },
+        {
+          "id": "reforma-e-revenda",
+          "titulo": "Reforma e revenda (flip)"
+        },
+        {
+          "id": "terrenos-e-loteamento",
+          "titulo": "Terrenos e loteamento"
+        },
+        {
+          "id": "self-storage",
+          "titulo": "Self-storage"
+        },
+        {
+          "id": "vagas-de-garagem",
+          "titulo": "Vagas de garagem"
+        },
+        {
+          "id": "predio-inteiro",
+          "titulo": "Prédio inteiro para renda (multifamily)"
+        },
+        {
+          "id": "coliving",
+          "titulo": "Coliving e aluguel por quarto"
+        }
+      ]
+    },
+    {
+      "id": "energia",
+      "titulo": "Energia",
+      "icone": "⚡",
+      "descricao": "Geração solar e infraestrutura elétrica como fonte de renda.",
+      "itens": [
+        {
+          "id": "solar-consumo-proprio",
+          "titulo": "Solar para consumo próprio"
+        },
+        {
+          "id": "geracao-compartilhada",
+          "titulo": "Usina solar de geração compartilhada"
+        },
+        {
+          "id": "solar-telhado-terceiros",
+          "titulo": "Solar no telhado de terceiros"
+        },
+        {
+          "id": "recarga-carro-eletrico",
+          "titulo": "Pontos de recarga para carro elétrico"
+        },
+        {
+          "id": "baterias-armazenamento",
+          "titulo": "Armazenamento de energia em baterias"
+        },
+        {
+          "id": "biogas-e-outras-fontes",
+          "titulo": "Biogás, eólica e pequenas hidrelétricas"
+        }
+      ]
+    },
+    {
+      "id": "negocios",
+      "titulo": "Pequenos negócios",
+      "icone": "🏪",
+      "descricao": "Negócios operacionais, do zero ou já funcionando.",
+      "itens": [
+        {
+          "id": "abrir-do-zero",
+          "titulo": "Abrir um negócio do zero"
+        },
+        {
+          "id": "comprar-negocio-existente",
+          "titulo": "Comprar um negócio que já funciona"
+        },
+        {
+          "id": "lavanderia-self-service",
+          "titulo": "Lavanderia self-service"
+        },
+        {
+          "id": "mini-mercado-condominio",
+          "titulo": "Mini mercado em condomínio"
+        },
+        {
+          "id": "vending-machines",
+          "titulo": "Máquinas de venda (vending)"
+        },
+        {
+          "id": "estacionamento",
+          "titulo": "Estacionamento"
+        },
+        {
+          "id": "aluguel-de-equipamentos",
+          "titulo": "Aluguel de equipamentos"
+        },
+        {
+          "id": "lava-jato-automatizado",
+          "titulo": "Lava-jato automatizado"
+        },
+        {
+          "id": "paineis-de-midia",
+          "titulo": "Painéis de mídia e outdoor"
+        },
+        {
+          "id": "terreno-torre-celular",
+          "titulo": "Aluguel de terreno para torre de celular"
+        },
+        {
+          "id": "frota-motoristas-app",
+          "titulo": "Frota de carros para motoristas de aplicativo"
+        },
+        {
+          "id": "coworking",
+          "titulo": "Coworking e salas compartilhadas"
+        }
+      ]
+    },
+    {
+      "id": "franquias",
+      "titulo": "Franquias",
+      "icone": "🏷️",
+      "descricao": "Modelos prontos: taxas, royalties, payback e como avaliar.",
+      "itens": [
+        {
+          "id": "microfranquias",
+          "titulo": "Microfranquias"
+        },
+        {
+          "id": "franquias-medias",
+          "titulo": "Franquias de porte médio"
+        },
+        {
+          "id": "multifranquia",
+          "titulo": "Multifranquia"
+        },
+        {
+          "id": "como-ler-a-cof",
+          "titulo": "Como ler a Circular de Oferta de Franquia"
+        }
+      ]
+    },
+    {
+      "id": "empresas",
+      "titulo": "Comprar e transformar empresas",
+      "icone": "🏭",
+      "descricao": "Como grandes investidores ganham: comprando, consertando e consolidando empresas.",
+      "itens": [
+        {
+          "id": "search-fund",
+          "titulo": "Empreendedorismo por aquisição (search fund)"
+        },
+        {
+          "id": "turnaround-upi",
+          "titulo": "Recuperar empresas em crise (turnaround e UPI)"
+        },
+        {
+          "id": "roll-up",
+          "titulo": "Roll-up: consolidar um setor fragmentado"
+        },
+        {
+          "id": "dip-financing",
+          "titulo": "Emprestar para empresa em recuperação (DIP)"
+        },
+        {
+          "id": "socio-capitalista",
+          "titulo": "Sócio-capitalista"
+        },
+        {
+          "id": "investimento-anjo",
+          "titulo": "Investimento-anjo"
+        },
+        {
+          "id": "equity-crowdfunding",
+          "titulo": "Equity crowdfunding"
+        }
+      ]
+    },
+    {
+      "id": "royalties",
+      "titulo": "Royalties e propriedade intelectual",
+      "icone": "🎵",
+      "descricao": "Receber pelo uso de músicas, marcas e patentes.",
+      "itens": [
+        {
+          "id": "royalties-musicais",
+          "titulo": "Royalties musicais"
+        },
+        {
+          "id": "marcas-e-patentes",
+          "titulo": "Licenciamento de marcas e patentes"
+        }
+      ]
+    },
+    {
+      "id": "creditos",
+      "titulo": "Créditos e ativos judiciais",
+      "icone": "⚖️",
+      "descricao": "Comprar direitos de receber dinheiro com desconto.",
+      "itens": [
+        {
+          "id": "precatorios",
+          "titulo": "Precatórios"
+        },
+        {
+          "id": "carteiras-de-dividas",
+          "titulo": "Carteiras de dívidas inadimplidas"
+        },
+        {
+          "id": "consorcio-contemplado",
+          "titulo": "Cartas de consórcio contempladas"
+        },
+        {
+          "id": "credito-para-pmes",
+          "titulo": "Crédito para PMEs e antecipação de recebíveis"
+        },
+        {
+          "id": "financiamento-de-processos",
+          "titulo": "Financiamento de processos judiciais (litigation finance)"
+        },
+        {
+          "id": "credito-com-garantia-de-imovel",
+          "titulo": "Empréstimo com garantia de imóvel entre particulares"
+        }
+      ]
+    },
+    {
+      "id": "ativos-reais",
+      "titulo": "Ativos reais",
+      "icone": "🌱",
+      "descricao": "Terra, floresta, gado, carbono e colecionáveis.",
+      "itens": [
+        {
+          "id": "terra-agro",
+          "titulo": "Terra para agro (arrendamento)"
+        },
+        {
+          "id": "florestas-plantadas",
+          "titulo": "Florestas plantadas"
+        },
+        {
+          "id": "parceria-pecuaria",
+          "titulo": "Parceria pecuária"
+        },
+        {
+          "id": "creditos-de-carbono",
+          "titulo": "Créditos de carbono"
+        },
+        {
+          "id": "colecionaveis",
+          "titulo": "Colecionáveis (carros, vinhos, relógios, arte)"
+        },
+        {
+          "id": "ouro-fisico",
+          "titulo": "Ouro e metais físicos"
+        }
+      ]
+    },
+    {
+      "id": "digitais",
+      "titulo": "Negócios digitais",
+      "icone": "💻",
+      "descricao": "Comprar ativos digitais que já geram receita.",
+      "itens": [
+        {
+          "id": "comprar-negocio-digital",
+          "titulo": "Comprar sites, e-commerces e micro-SaaS"
+        },
+        {
+          "id": "dominios",
+          "titulo": "Domínios"
+        }
+      ]
+    },
+    {
+      "id": "exterior",
+      "titulo": "Exterior",
+      "icone": "🌎",
+      "descricao": "Proteger parte do patrimônio em outra moeda, sem passar pela bolsa.",
+      "itens": [
+        {
+          "id": "renda-fixa-em-dolar",
+          "titulo": "Conta e renda fixa em dólar"
+        },
+        {
+          "id": "imoveis-no-exterior",
+          "titulo": "Imóveis no exterior"
+        }
+      ]
+    },
+    {
+      "id": "capital-humano",
+      "titulo": "Capital humano",
+      "icone": "🎓",
+      "descricao": "O investimento com maior retorno para quem está começando: a própria capacidade de gerar renda.",
+      "itens": [
+        {
+          "id": "educacao-e-certificacoes",
+          "titulo": "Educação, idiomas e certificações"
+        },
+        {
+          "id": "rede-e-reputacao",
+          "titulo": "Rede de contatos e reputação"
+        }
+      ]
+    }
+  ],
+  "transversais": [
+    {
+      "id": "guias",
+      "titulo": "Guias gerais",
+      "icone": "🧭",
+      "descricao": "Conhecimentos que valem para todos os investimentos.",
+      "itens": [
+        {
+          "id": "como-ler-as-fichas",
+          "titulo": "Como ler as fichas"
+        },
+        {
+          "id": "impostos",
+          "titulo": "Impostos e planejamento tributário"
+        },
+        {
+          "id": "sinais-de-golpe",
+          "titulo": "Sinais de golpe"
+        },
+        {
+          "id": "como-os-grandes-fazem",
+          "titulo": "Como os grandes fazem"
+        },
+        {
+          "id": "glossario",
+          "titulo": "Glossário"
+        }
+      ]
+    }
+  ]
+}
